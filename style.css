@@ -85,7 +85,7 @@
 
 }
 
-.picture {
+.polaroid > .picture {
    width:12em;
    height: 12em;
    margin-left: 1.5em;
@@ -94,7 +94,7 @@
    color: white;
 }
 
-.picture > img {
+.polaroid > .picture > img {
    width: 12em;
    border: 0.01em, solid, black;
    max-width: 100%;
