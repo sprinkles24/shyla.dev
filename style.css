@@ -1,8 +1,9 @@
  
  
  body {
-    background-color: rgb(37, 4, 41);
-    color:white;
+    background-color: #f8e5e6;
+    color: #3C4D3E;
+   /* rgb(37, 4, 41) #ffc8e5 */
  }
 
  h1 {
@@ -16,20 +17,20 @@
  }
 
  h2 {
-    font-family: "Jersey 10", sans-serif;
+    font-family: "Mochiy Pop One", sans-serif;
     font-weight: 300;
     font-style: normal;
-    font-size: 1.75em;
+    font-size: 1.2em;
     text-align: center;
     margin-top: 1em;
 
  }
 
  h3 {
-    font-family: "Jersey 10", sans-serif;
+    font-family: "Mochiy Pop One", sans-serif;
     font-weight: 500;
     font-style: normal;
-    font-size: 2em;
+    font-size: 1.5em;
     margin: 0.1em;
  }
 
@@ -41,11 +42,21 @@
 .menu {
     display: flex;
     flex-direction: row;
-    font-family: "Jersey 10", sans-serif;
-    font-size: 1.5em;
+    font-family: "Mochiy Pop One", sans-serif;
+    font-size: 1em;
     justify-content: space-evenly;
-    max-width: 20em;
+    max-width: 35em;
     margin: auto;
+    padding: 0.25em;
+    border: 0.1em solid rgb(255, 192, 238);
+}
+
+.menu > a {
+   color: #3C4D3E;
+}
+
+.menu > .dottedUnderline {
+   border-color: #3C4D3E;
 }
 
 .pageHeading {
@@ -53,7 +64,7 @@
 }
 
 .box {
-   background-color: rgba(255, 127, 187, 0.439);
+   background-color: #52755370;
    border-radius: 1em;
    padding: 2em;
    margin: 1em;
@@ -99,7 +110,7 @@
 
 .polaroid > .picture > img {
    width: 12em;
-   border: 0.01em, solid, black;
+   border: 0.01em, solid, #3C4D3E;
    max-width: 100%;
    height: auto;
 }
@@ -124,6 +135,9 @@
    margin-bottom: 0.3em;
 }
 
+/* #findMe > img {
+} */
+
 .tooltipContainer { /* all tooltip classes modified from https://www.w3schools.com/css/css_tooltip.asp */
    position: relative;
    display: inline-block;
@@ -145,8 +159,8 @@
 }
 
 .dottedUnderline {
-  color: white;
-  border-bottom: 0.125em dotted white;
+  /* color: white; */
+  border-bottom: 0.2em dotted white;
   display: inline;
   text-decoration: none;
 
@@ -160,8 +174,8 @@
   font-style: normal;
 }
 
-.pixelFont {
-  font-family: "Jersey 10", sans-serif;
+.bubbleFont {
+  font-family: "Mochiy Pop One", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
